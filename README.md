@@ -1,2 +1,2 @@
-# flashcards2
-Study Guides Free Digitgal Flashcards
+# studycards
+Study Guides Free Digital Flashcards
